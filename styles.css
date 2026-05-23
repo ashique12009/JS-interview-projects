@@ -1,0 +1,116 @@
+/* styles.css */
+
+/* Default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+#userList {
+  list-style: none;
+  margin-top: 20px;
+}
+
+#userList li {
+  background: #e9ecef;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 5px;
+  font-size: 18px;
+}
+
+/* =========================
+   Mobile: <= 480px
+========================= */
+@media screen and (max-width: 480px) {
+  .container {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  button {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  #userList li {
+    font-size: 16px;
+  }
+}
+
+/* =========================
+   Tablet: 481px - 1024px
+========================= */
+@media screen and (min-width: 481px) and (max-width: 1024px) {
+  .container {
+    max-width: 600px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  button {
+    font-size: 16px;
+  }
+}
+
+/* =========================
+   Desktop: >= 1024px
+========================= */
+@media screen and (min-width: 1024px) {
+  .container {
+    max-width: 700px;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+
+  button {
+    font-size: 18px;
+  }
+}
