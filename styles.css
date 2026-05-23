@@ -59,6 +59,10 @@ button:hover {
   font-size: 18px;
 }
 
+#loadingMessage{
+  display: none;
+}
+
 /* =========================
    Mobile: <= 480px
 ========================= */
